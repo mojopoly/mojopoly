@@ -15,6 +15,8 @@ I scope, build and ship LLM products end to end, then put a gate in front of the
 
 **Open source**
 
+- [refund-desk](https://github.com/mojopoly/refund-desk): a Claude support agent bound by a written refund policy, with an eval gate on accuracy, wrong refunds, leaks and cost. [Live demo](https://refund-desk-3if1u18y9-theceslamian-2905s-projects.vercel.app)
+- [icebreaker](https://github.com/mojopoly/icebreaker): Chrome extension that drafts first messages grounded in the page you're on, with checks that catch invented details
 - [evalgate](https://github.com/mojopoly/evalgate): accuracy, safety and cost gates for LLM features, extracted from the grader above
 - [three-loops](https://github.com/mojopoly/three-loops): the AI coding playbook I run on all three codebases
 
