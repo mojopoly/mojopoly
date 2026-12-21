@@ -10,7 +10,7 @@ I scope, build and ship LLM products end to end, then put a gate in front of the
 
 **Shipped for clients**
 
-- Dealer AI CRM at Cole Automotive: orchestrator state machine, guardrails and eval scripts. 12 week pilot to 3 stores, then rollout.
+- AI lead desk for a dealer group: orchestrator state machine, guardrails and eval scripts. 2x email and +25% text conversion vs human reps, AI cost under 2% of lead price. [Case study](https://github.com/mojopoly/case-studies/tree/main/dealer-ai-lead-desk)
 - LLM document summarizer at iCapital: cut analyst review time 70%.
 
 **Open source**
